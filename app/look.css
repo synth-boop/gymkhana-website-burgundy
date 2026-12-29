@@ -1,13 +1,13 @@
 /* The look of President_s_Office___Students__Gymkhana.html, whose colour names are kept: --m main, --c page, --b cards and panels.
-   It comes last and only changes colours, borders and underlines. The first part is that file's own rules; the second carries the
-   same look to what the President's Office page does not have. */
+   It comes last and only changes colours, borders and underlines. The first part is that file's own rules. The second keeps what the
+   file leaves in the site's first colours, so the President's Office page is the same as the file. The third carries the look to what
+   that page does not have. The menu, banner and heading marks are shared, so they are the same on every page. */
 :root { --m: #4f1d26; --c: #eae1d8; --b: #b5c8d7; --mark: var(--b); }
 
 @media screen {
 /* 1. From the file */
 body, .campus-page, .campus-main, .campus-body, .bodies-source { background-color: var(--c); color: var(--m); }
 .campus-page { --c-bg: var(--c); --c-surface: var(--b); --c-soft: var(--b); --c-text: var(--m); --c-muted: var(--m); --c-accent: var(--m); --c-accent-ink: var(--c); --c-line: #d8d4b4; }
-.campus-hero { --banner-foot: var(--c); }
 :is(.person-card, .info-president, .svc-contents, .president-committees, .president-initiatives, .avatar) { background-color: var(--b) !important; border-color: var(--m) !important; color: var(--m) !important; }
 .svc-contents a { background: #f9f9f1; }
 .campus-hero, .campus-hero-copy, .gymkhana-footer, .footer--crow, .mobile-drawer__content, .header__nav-menu, .header--overlay { background-color: var(--m) !important; color: var(--c) !important; }
@@ -20,17 +20,17 @@ body, .campus-page, .campus-main, .campus-body, .bodies-source { background-colo
 :focus-visible { outline: 3px solid var(--mark) !important; }
 .campus-section-title { border-color: var(--mark); }
 
-/* 2. The same look elsewhere */
-/* Menu: the file leaves white behind its cream words, so the bar and its open menus are solid here */
-.header--overlay :is(.header__nav, .header--overlay-inner) { background-color: transparent !important; }
-.js .original .header--overlay .header__nav-menu .header__nav-heading span, .js .original .header--overlay .header__nav-menu ul::before { background-color: var(--m) !important; }
-.js .original .header--overlay .header__nav-menu li:first-child { border-top-color: transparent; }
-.js .original .header--overlay .header__nav-menu li + li { border-top-color: color-mix(in srgb, var(--c) 40%, var(--m)); }
-.js .original .header--overlay .header__nav-menu li a::before { background-color: var(--mark); }
-.js .original .header--overlay .header__nav-heading::before { background-image: repeating-linear-gradient(-45deg, var(--mark), var(--mark) 1px, transparent 2px, transparent 5px); }
-.js .original .header--overlay .header__nav-link.js-collapsible-button-expanded::after { background: var(--b); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
-.header--overlay :is(.dropdown-icon, .menu-icon, svg) { color: inherit; }
+/* 2. Left as they are in the file */
+.svc-section, .bodies-detail { background-color: var(--c); }
+.skip-link { background: #cfc493; color: #005432; }
+.campus-page > .original, .original .header--overlay { --color-text-dark: #303434; }
+.original .header--overlay { --color-accent-teal: #009374; }
+.header--overlay .header__nav { background-color: #fff; }
+.campus-hero { --hatch-ink: #9ccb3b; }
+.campus-body { --hatch-ink: #006747; }
+.svc-contents a:hover { border-color: #006747; background: #edebd1; }
 
+/* 3. The same look elsewhere */
 /* Buttons on dark areas */
 :is(.campus-hero, .campus-cta-band, .campus-support, .cth-fest, .cal-hero) .campus-button:not(.campus-button-ghost, :hover) { background-color: var(--mark) !important; border-color: var(--mark) !important; color: var(--m) !important; }
 :is(.campus-hero, .campus-cta-band, .campus-support, .cth-fest, .cal-hero) .campus-button:not(.campus-button-ghost) * { color: var(--m) !important; }
