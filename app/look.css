@@ -90,18 +90,6 @@ body, .campus-page, .campus-main, .campus-body, .bodies-source { background-colo
 .ab-general span { color: var(--m); }
 .ab-preamble strong { color: var(--m) !important; }
 
-/* The home page's puzzle band: the sheet's blue, with everything on it in burgundy */
-.original .campus-puzzle { background-color: var(--b); color: var(--m); }
-.original .campus-puzzle :is(.section__heading, .link-list a, .link-list a:visited) { color: var(--m); }
-.original .campus-puzzle .section__heading::before { background: repeating-linear-gradient(-45deg, var(--m), var(--m) 1px, transparent 2px, transparent 5px); }
-.original .campus-puzzle .chevrons-list a::before { background-color: var(--m); }
-.original .campus-puzzle .link-list--alt li + li { border-top-color: var(--m); }
-.original .campus-puzzle__moves { background: var(--m); color: var(--c); }
-.original .campus-puzzle__moves output { color: var(--b); }
-.original .campus-puzzle__controls button { background: color-mix(in srgb, var(--m) 14%, transparent); }
-.original .campus-puzzle__controls button:is(:hover, [aria-pressed="true"]) { background: color-mix(in srgb, var(--m) 28%, transparent); }
-.campus-puzzle :focus-visible { outline-color: var(--m) !important; }
-
 /* The footer: the sheet's blue on every page, asked for after the match with the file, where it is burgundy */
 .original .gymkhana-footer.footer--crow { border-top-color: var(--m) !important; background-color: var(--b) !important; color: var(--m) !important; }
 .original .gymkhana-footer.footer--crow :is(h1, h2, h3, h4, p, li, a, span, button, div, address) { color: var(--m) !important; }
