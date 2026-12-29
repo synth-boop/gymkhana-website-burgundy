@@ -1,13 +1,13 @@
-/* Shared design tokens: green, gold and sand, with Barlow Condensed headings over Open Sans text.
+/* Shared design tokens: burgundy (--green, --evergreen), blue (--gold, --apple, --teal) and cream (--sand), with Barlow Condensed headings over Open Sans text.
    The menu, footer and home page do not use this file: they keep the rules of usf_homepage.html (original.css). */
 :root {
   /* Colour */
-  --green-700: #008056; --green: #006747; --green-900: #01533b; --green-950: #002f22;
-  --evergreen: #005432; --evergreen-950: #003b20;
-  --gold: #cfc493; --gold-400: #baa665;
-  --sand: #edebd1; --sand-tint: #f9f9f1;
-  --apple: #9ccb3b; --teal: #009374;
-  --slate: #466069; --softblack: #303434; --mist: #f4f5f5; --outline: #7f8a93;
+  --green-700: #74323b; --green: #511d23; --green-900: #451820; --green-950: #24090d;
+  --evergreen: #3d141a; --evergreen-950: #2e0e13;
+  --gold: #b4c7d6; --gold-400: #8fa9bf;
+  --sand: #ebe3d8; --sand-tint: #f8f5f0;
+  --apple: #b4c7d6; --teal: #55748f;
+  --slate: #4a5a69; --softblack: #2e2527; --mist: #f4f5f5; --outline: #7f8a93;
 
   /* Type */
   --sans: "Open Sans", Arial, sans-serif;
