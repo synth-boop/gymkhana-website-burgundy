@@ -3,7 +3,7 @@
   --c-bg: #fff; --c-surface: var(--sand-tint); --c-soft: var(--sand); --c-text: var(--softblack); --c-muted: var(--slate); --c-line: #dacfc1;
   --c-accent: var(--green); --c-accent-ink: #fff; --c-deep: var(--evergreen); --c-deep-ink: #fff; --radius: 8px;
   --c-shadow: 0 1px 2px #24090d14, 0 14px 28px -14px #24090d40;
-  --c-go: #2f4a61; --c-go-bg: #dce6ee; --c-info: #511d23; --c-info-bg: #ebe3d8; --c-gold: #5b4636; --c-gold-bg: #f3ece2; --c-past: #5f5a5b; --c-past-bg: #ecebea;
+  --c-go: #2f4a61; --c-go-bg: #dce6ee; --c-info: #4f1d26; --c-info-bg: #eae1d8; --c-gold: #5b4636; --c-gold-bg: #f3ece2; --c-past: #5f5a5b; --c-past-bg: #ecebea;
   --text: var(--sans);
 }
 
@@ -26,7 +26,7 @@
 }
 
 .campus-photo-caption { left: 0; bottom: 0; right: auto; max-width: 80%; padding: .7rem 1rem; background: #24090de6; }
-.campus-photo-caption small { color: #b4c7d6; }
+.campus-photo-caption small { color: #b5c8d7; }
 .campus-more-grid a, .campus-more-grid a > svg:first-child { border-radius: .4rem; }
 
 .campus-checklist summary, .campus-card-chip { font-family: var(--display); font-weight: 600; font-size: 1.5rem; }
@@ -103,7 +103,7 @@
 /* Navbar logo: the Gymkhana, or the council on its own pages */
 
 /* Avatars: photo or placeholder */
-.avatar { position: relative; display: block; flex: none; overflow: hidden; background: var(--c-soft, #ebe3d8); color: #4a5a69; }
+.avatar { position: relative; display: block; flex: none; overflow: hidden; background: var(--c-soft, #eae1d8); color: #4f1d26; }
 .avatar[data-shape="square"] { inline-size: 100%; aspect-ratio: 1; }
 .avatar[data-shape="portrait"] { inline-size: 100%; max-inline-size: 16rem; aspect-ratio: 6 / 7; border-radius: .25rem; }
 .avatar[data-shape="round"] { inline-size: 4rem; block-size: 4rem; border-radius: 50%; }
@@ -157,7 +157,7 @@ nav.campus-tabs { position: relative; }
 .gslide[data-place="-1"] .gslide-frame { transform: translate(calc(-50% - 25%), -50%) scale(.8); filter: brightness(.7); }
 .gslide[data-place="hidden"] { z-index: 1; }
 .gslide[data-place="hidden"] .gslide-frame { transform: translate(-50%, -50%) scale(.7); opacity: 0; pointer-events: none; }
-.gslider-arrow { position: absolute; top: 50%; z-index: 4; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; margin-top: -1.375rem; border: 0; border-radius: 50%; background: #fff; color: #2e2527; box-shadow: 0 .4rem 1rem #24090d40; cursor: pointer; transition: transform 230ms cubic-bezier(.22, 1, .36, 1), background-color 230ms; }
+.gslider-arrow { position: absolute; top: 50%; z-index: 4; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; margin-top: -1.375rem; border: 0; border-radius: 50%; background: #fff; color: #4f1d26; box-shadow: 0 .4rem 1rem #24090d40; cursor: pointer; transition: transform 230ms cubic-bezier(.22, 1, .36, 1), background-color 230ms; }
 .gslider-arrow[data-dir="prev"] { left: clamp(.5rem, 1.5%, 1.5rem); }
 .gslider-arrow[data-dir="next"] { right: clamp(.5rem, 1.5%, 1.5rem); }
 .gslider-arrow:hover { transform: scale(1.08); background: #fff; }

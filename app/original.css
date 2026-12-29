@@ -1,5 +1,5 @@
 /* Copied by script from usf_homepage.html, rule for rule. Do not edit: this is what keeps the menu, footer and home page
-   identical to that file, except the colours: burgundy #511d23, cream #ebe3d8 and blue #b4c7d6 stand where that file has
+   identical to that file, except the colours: burgundy #4f1d26, cream #eae1d8 and blue #b5c8d7 stand where that file has
    green, sand and gold. The colour names below are still that file's own. ":where(.original)" only limits the rules to those parts and does not change which rule wins. */
 .original {
 	--color-primary-usfgreen-50: #EBFBFF;
@@ -10,13 +10,13 @@
 	--color-primary-usfgreen-500: #B1C8DA;
 	--color-primary-usfgreen-600: #B1C8DA;
 	--color-primary-usfgreen-700: #74323b;
-	--color-primary-usfgreen-800: #511d23;
+	--color-primary-usfgreen-800: #4f1d26;
 	--color-primary-usfgreen-900: #451820;
 	--color-primary-usfgreen-950: #24090D;
 	--color-primary-gold-50: #F6F2ED;
 	--color-primary-gold-100: #EEE4D6;
 	--color-primary-gold-200: #D6CCBF;
-	--color-primary-gold-300: #B4C7D6;
+	--color-primary-gold-300: #b5c8d7;
 	--color-primary-gold-400: #8FA9BF;
 	--color-primary-gold-500: #7D99AF;
 	--color-primary-gold-600: #997646;
@@ -36,7 +36,7 @@
 	--color-secondary-evergreen-900: #3d141a;
 	--color-secondary-evergreen-950: #2E0E13;
 	--color-secondary-sand-50: #F7F2EA;
-	--color-secondary-sand-100: #EBE3D8;
+	--color-secondary-sand-100: #eae1d8;
 	--color-secondary-sand-200: #DBD1C3;
 	--color-secondary-sand-300: #A5C2D8;
 	--color-secondary-sand-400: #8FABC2;
@@ -50,7 +50,7 @@
 	--color-accent-apple-100: #DEF4FF;
 	--color-accent-apple-200: #BCD3E5;
 	--color-accent-apple-300: #B1C8DA;
-	--color-accent-apple-400: #B4C7D6;
+	--color-accent-apple-400: #b5c8d7;
 	--color-accent-apple-500: #B1C8DA;
 	--color-accent-apple-600: #b1c8da;
 	--color-accent-apple-700: #602A2F;
@@ -118,7 +118,7 @@
 	--color-neutral-slate-300: #A5B7C6;
 	--color-neutral-slate-400: #72959E;
 	--color-neutral-slate-500: #567A84;
-	--color-neutral-slate-600: #4a5a69;
+	--color-neutral-slate-600: #4f1d26;
 	--color-neutral-slate-700: #41555D;
 	--color-neutral-slate-800: #3A4950;
 	--color-neutral-slate-900: #343F45;
@@ -153,7 +153,7 @@
 	--color-neutral-softblack-500: #5E5051;
 	--color-neutral-softblack-600: #3C2F30;
 	--color-neutral-softblack-700: #2C2121;
-	--color-neutral-softblack-800: #2e2527;
+	--color-neutral-softblack-800: #4f1d26;
 	--color-neutral-softblack-900: #100909;
 	--color-neutral-softblack-950: #090B0B;
 	--color-primary-usfgreen: var(--color-primary-usfgreen-800);
@@ -1116,7 +1116,7 @@
 	top: 0;
 	left: 0;
 	background-color: var(--color-primary-usfgreen);
-	background: linear-gradient(180deg, rgba(81, 29, 35, 0.75), transparent);
+	background: linear-gradient(180deg, rgba(79, 29, 38, 0.75), transparent);
 	z-index: -1;
 	transition: height 0.5s;
 }
@@ -1670,7 +1670,7 @@
 }
 :where(.original) .audience-gateway {
 	background-color: var(--color-primary-usfgreen);
-	background-image: linear-gradient(90deg, rgba(103, 48, 53, 0.5), rgba(81, 29, 35, 0.6) 80%), linear-gradient(rgba(81, 29, 35, 0.35), rgba(81, 29, 35, 0.35)), url("https://www.usf.edu/_resources/images/v4/template-elements/halftone-stripes-usfgreen-small.png");
+	background-image: linear-gradient(90deg, rgba(103, 48, 53, 0.5), rgba(79, 29, 38, 0.6) 80%), linear-gradient(rgba(79, 29, 38, 0.35), rgba(79, 29, 38, 0.35)), url("https://www.usf.edu/_resources/images/v4/template-elements/halftone-stripes-usfgreen-small.png");
 	background-blend-mode: normal, normal, luminosity;
 	background-position: center;
 	color: var(--color-text-light);
@@ -1922,7 +1922,7 @@
 	background-color: var(--color-primary-usfgreen);
 }
 :where(.original) .section--usfgreen.section--top-desc-tint:before {
-	background-image: linear-gradient(1.5deg, #B4C7D6 50%, transparent calc(50% + 2px));
+	background-image: linear-gradient(1.5deg, #b5c8d7 50%, transparent calc(50% + 2px));
 }
 :where(.original) .section--usfgreen.section--top-desc-solid:before {
 	background-image: linear-gradient(1.5deg, var(--color-primary-usfgreen) 50%, transparent calc(50% + 2px));
@@ -1940,14 +1940,14 @@
 	}
 }
 :where(.original) .section--usfgreen.section--connected-lines-left {
-	background-image: linear-gradient(180deg, transparent, var(--color-primary-usfgreen) 40%), linear-gradient(rgba(81, 29, 35, 0.5), rgba(81, 29, 35, 0.5)), url("https://www.usf.edu/_resources/images/v4/template-elements/connected-lines-usfgreen.svg");
+	background-image: linear-gradient(180deg, transparent, var(--color-primary-usfgreen) 40%), linear-gradient(rgba(79, 29, 38, 0.5), rgba(79, 29, 38, 0.5)), url("https://www.usf.edu/_resources/images/v4/template-elements/connected-lines-usfgreen.svg");
 	background-blend-mode: normal, normal, luminosity;
 	background-size: 200%;
 }
 
 @media (min-width: 768px) {
 	:where(.original) .section--usfgreen.section--connected-lines-left {
-		background-image: linear-gradient(90deg, transparent, var(--connected-lines-fade, var(--color-primary-usfgreen) 50%)), linear-gradient(rgba(81, 29, 35, 0.5), rgba(81, 29, 35, 0.5)), url("https://www.usf.edu/_resources/images/v4/template-elements/connected-lines-usfgreen.svg");
+		background-image: linear-gradient(90deg, transparent, var(--connected-lines-fade, var(--color-primary-usfgreen) 50%)), linear-gradient(rgba(79, 29, 38, 0.5), rgba(79, 29, 38, 0.5)), url("https://www.usf.edu/_resources/images/v4/template-elements/connected-lines-usfgreen.svg");
 	background-blend-mode: normal, normal, luminosity;
 		background-size: auto;
 	}
@@ -1959,7 +1959,7 @@
 	background-color: var(--color-secondary-evergreen);
 }
 :where(.original) .section--evergreen.section--top-desc-tint:before {
-	background-image: linear-gradient(1.5deg, #B4C7D6 50%, transparent calc(50% + 2px));
+	background-image: linear-gradient(1.5deg, #b5c8d7 50%, transparent calc(50% + 2px));
 }
 :where(.original) .section--evergreen.section--top-desc-solid:before {
 	background-image: linear-gradient(1.5deg, var(--color-secondary-evergreen) 50%, transparent calc(50% + 2px));
@@ -2455,7 +2455,7 @@
 	content: "";
 }
 :where(.original) .council-card--mnc { --council-card-accent: #d9a09c; }
-:where(.original) .council-card--snt { --council-card-accent: #b4c7d6; }
+:where(.original) .council-card--snt { --council-card-accent: #b5c8d7; }
 :where(.original) .council-card--gns { --council-card-accent: #8fb0c4; }
 :where(.original) .council-card--anc-ug { --council-card-accent: #e2d0b6; }
 :where(.original) .council-card--anc-pg { --council-card-accent: #b9acb9; }
@@ -3368,8 +3368,8 @@ body:has(.life-iitk__preview[open]) { overflow: hidden; }
 }
 :where(.original) .president {
 	--president-serif: "Newsreader", Georgia, serif;
-	--president-forest: #511d23;
-	--president-forest-dark: #511d23;
+	--president-forest: #4f1d26;
+	--president-forest-dark: #4f1d26;
 	--president-cream: #dccdb9;
 	--president-paper: #f5efe8;
 	--president-border: #e3d9cb;

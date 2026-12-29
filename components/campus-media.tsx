@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const tones = ["#511d23", "#3d141a", "#451820", "#7a4a50", "#4a5a69", "#6b5a58"];
+const tones = ["#4f1d26", "#3d141a", "#451820", "#7a4a50", "#4f1d26", "#6b5a58"];
 
 export function toneFor(text: string) {
   let hash = 0;
